@@ -19,9 +19,6 @@ document.addEventListener('DOMContentLoaded', () => {
 const musicBtn = document.getElementById('musicToggle');
 const musicIcon = document.getElementById('musicIcon');
 const heroSection = document.getElementById('inicio');
-  /* ===== FOTO ===== */
-const photo = document.querySelector('.hero-photo');
-const photoImg = photo.querySelector('.hero-img');
 
 // MODO CLARO: musiquita alegre tipo caja de música (notas en Hz, 0 = silencio)
 const LIGHT_MELODY = [
@@ -36,6 +33,11 @@ const DARK_CHORDS = [
   [130.81, 261.63, 329.63, 392.0],
   [98.0, 196.0, 246.94, 293.66]
 ];
+/* ===== FOTO: salto y corazoncitos al hacer clic ===== */
+const photo = document.querySelector('.hero-photo');
+const photoImg = photo.querySelector('.hero-img');
+const HEARTS = ['💖', '💕', '✨', '🌸', '💗'];
+
 /* ===== FOTO: efecto 3D al mover el mouse ===== */
 photo.addEventListener('mousemove', (e) => {
   const r = photo.getBoundingClientRect();
@@ -48,8 +50,7 @@ photo.addEventListener('mouseleave', () => {
   photoImg.style.setProperty('--rx', '0deg');
   photoImg.style.setProperty('--ry', '0deg');
 });
-/* ===== FOTO: salto y corazoncitos al hacer clic ===== */
-const HEARTS = ['💖', '💕', '✨', '🌸', '💗'];
+
 
 photo.addEventListener('click', () => {
   // Reinicia y dispara el salto
