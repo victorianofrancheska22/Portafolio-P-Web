@@ -19,6 +19,9 @@ document.addEventListener('DOMContentLoaded', () => {
 const musicBtn = document.getElementById('musicToggle');
 const musicIcon = document.getElementById('musicIcon');
 const heroSection = document.getElementById('inicio');
+  /* ===== FOTO ===== */
+const photo = document.querySelector('.hero-photo');
+const photoImg = photo.querySelector('.hero-img');
 
 // MODO CLARO: musiquita alegre tipo caja de música (notas en Hz, 0 = silencio)
 const LIGHT_MELODY = [
@@ -46,8 +49,6 @@ photo.addEventListener('mouseleave', () => {
   photoImg.style.setProperty('--ry', '0deg');
 });
 /* ===== FOTO: salto y corazoncitos al hacer clic ===== */
-const photo = document.querySelector('.hero-photo');
-const photoImg = photo.querySelector('.hero-img');
 const HEARTS = ['💖', '💕', '✨', '🌸', '💗'];
 
 photo.addEventListener('click', () => {
